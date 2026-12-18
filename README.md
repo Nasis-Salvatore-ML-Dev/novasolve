@@ -40,5 +40,7 @@ L and U are stored compactly in place (the unit diagonal of L is implicit), and 
 | 7 | PINN inference engine | Planned |
 | 8 | Benchmarks and OpenMP | Planned |
 
+## License
+
 MIT. See [LICENSE](LICENSE).
  
