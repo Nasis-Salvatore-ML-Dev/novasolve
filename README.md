@@ -1,6 +1,6 @@
 # NovaSolve
 
-A from-scratch C++20 numerical library for solving PDEs, classically (finite differences and iterative linear algebra) and through physics-informed neural network (PINN) inference, with direct performance comparisons between the two. Intended for scientific computing and HPC workloads.
+C++20 numerical library: dense and CSR sparse matrices, LU with partial pivoting, unit-tested. Paused; planned CG solver and PINN inference engine.
 
 **Status: paused after iteration 3 to focus on another project.** Iterations 1–3 (dense linear algebra, LU factorization, CSR sparse storage) are complete and tested; iterations 4–8 are planned.
 
